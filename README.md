@@ -1,48 +1,21 @@
 # eco-finance-import-validator
 
-A typed batch-import pipeline with schema validation, normalization, and rejection reporting.
+A typed batch validator for portfolio cash-activity and position-snapshot import rows.
 
-## Domain
+## What it does
 
-This repository implements a concrete financial operations design around accounts and transaction records.
+`validateActivityBatch` accepts a JSON array with the exact documented schema, normalizes identifiers, validates activity type/date/currency/minor-unit values, and returns accepted records alongside row-numbered rejection reasons. Duplicate IDs within a batch, extra fields, invalid calendar dates, unsupported operations, and unsafe or negative amounts are rejected. The HTTP service exposes this at `POST /portfolio-activity/import`; it validates but never imports into an external account system.
 
-## Architecture
-
-- Domain-specific entity validation
-- Atomic JSON persistence with startup recovery
-- Immutable audit history
-- REST-style HTTP endpoints
-- Dependency-free runtime
-- Focused unit/integration tests
-- GitHub Actions CI
-
-## API
-
-Start with:
+## Run and validate
 
 ```powershell
 npm ci
+npm run check
+npm run build
+npm test
 npm start
 ```
 
-- `GET /health`
-- `GET /accounts`
-- `POST /accounts`
+The API listens on `127.0.0.1:4173`; `GET /health` is available. Examples are synthetic. Do not include credentials or personal data in import rows. This project does not trade, initiate payments, or provide investment or credit advice.
 
-Example:
-
-```powershell
-curl.exe -H "Content-Type: application/json" -d "{\"id\":\"demo-1\",\"status\":\"active\"}" http://127.0.0.1:4173/accounts
-```
-
-## Tests
-
-```powershell
-npm ci
-npm test
-npm run check
-```
-
-## Scope
-
-This is a complete standalone starter with real validation and persistence. It is not a hosted SaaS deployment, and external identity, scaling, and operator integrations are intentionally not included.
+See the [architecture](docs/architecture.md) and [project overview](docs/index.html).
