@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-finance-import-validator",
+  "iv": "gi_8OFFp7ERiF0Wj",
+  "authTag": "tLAoLNlcB8-JKfRiKkof4A",
+  "ciphertext": "iieLeSQ1mkj9z4jPFkDc-5Zhe3-8-jxjrtcNuDt62yNdKl4ayr9XE7QL7UhqQiSlyOu4KSwq3RF_sSTGvq246LCt0gneQAKay-2lkS1jvxLZfWy8vMWmYTYUr_pr8F2GNny2A0_2maRuuwOw-rMZ5Qh84FvrPKz5wSY9dSCXmqNH2YcCIFwPQBHzY3VM46DTUISdrHb2oDCf0d6E4FceCc51i2nKNAys8uiTW0qVZfbTVfIiAVCbUe4eZVKJxyEunO9-5Tcr1FBSbJqXNODJr75_WCjpjznlTixkclUYA_9jOlNUgMw0b-9MowFAQevX4Hyz2TgZGJ1OMVAlXfze0MDi2y-OjGPGZgvXZENaYYpuFmn9UVkeV54VtEFQsUjWVzSmeH92odsuoXwmT9TMBzB2ttnJoIzMW38w2dN2dwvauSu8UxlWvOpb29BJa0zG27H74mUt0x_U0FiHD1zy51zbgSFpfPQxKLrJrmt70TRmXUVws_gMsBJdP-OdX8uUCwGtgdLFUVo8Xg7fR1at5E274jxfYGBcJ_1QOHBUQwyENL5c3aQTRbwWxgVxN4R7Wxu9JXX_QGMP-Qv666O_sdyKkifaHKn6caqs2YDbf65jnz59i4woOkTiUBHqKyowj_lN-Nv6UGf2vRY-QanEogwq5yL1A7Rmgis16awyEbo2P8cG5NxzmumoI_6UugjCLeM372800yNnXA1p8ThZJ0wIsj1IBu11MDPuwLWxNIUm4Yhc-9jMlStN0Z8Nj7fJxtx747B31hLLZw",
+  "encryptedAt": "2026-12-11T07:20:57.572Z"
+}
