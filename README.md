@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-finance-import-validator) | [README](https://github.com/simoouahbiGHALINOA/eco-finance-import-validator#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-finance-import-validator/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 💳 Finance Import Validator
+
+**About 🏦:** Strict row-level validation for supplied synthetic 📥 financial activity batches. | ECO-SYS
+
+✅️ **Website:** [https://simoouahbighalinoa.github.io/eco-finance-import-validator/](https://simoouahbighalinoa.github.io/eco-finance-import-validator/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥦
+
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
